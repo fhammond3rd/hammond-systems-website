@@ -13,6 +13,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="alternate icon" href="assets/img/favicon.png">
   <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="preload" href="assets/img/hsl-wearable-augmentation-blueprint.webp" as="image" type="image/webp">
 </head>
 
 <body>
@@ -36,6 +37,7 @@
         <a href="#focus">Technology</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#projects">Projects</a>
+        <a href="#ip-portfolio">IP Portfolio</a>
         <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
@@ -57,16 +59,21 @@
         </div>
 
         <div class="hero-card" aria-label="Hammond Systems Laboratory positioning summary">
-          <<img class="hero-mark" src="assets/img/hsl-submark-blue-transparent.png" alt="">
-          <h2>Engineering augmentation with clinical discipline.</h2>
-          <p>
-            HSL bridges robotics, wearable devices, AI-enabled perception, physiological monitoring, and assistive systems for high-impact applications.
-          </p>
-          <dl class="metrics">
-            <div><dt>Focus</dt><dd>Wearable AI</dd></div>
-            <div><dt>Domains</dt><dd>Medical · Defense · Commercial</dd></div>
-            <div><dt>Model</dt><dd>IP · Grants · Consulting</dd></div>
-          </dl>
+          <figure class="hero-blueprint">
+            <img src="assets/img/hsl-wearable-augmentation-blueprint.webp" alt="Concept rendering of a wearable human augmentation system with smart glasses, a sensor harness and assistive orthoses, accompanied by exploded component views." width="1671" height="941" fetchpriority="high">
+            <figcaption>Human augmentation · Concept visualization</figcaption>
+          </figure>
+          <div class="hero-card-body">
+            <h2>Engineering augmentation with clinical discipline.</h2>
+            <p>
+              HSL bridges robotics, wearable devices, AI-enabled perception, physiological monitoring, and assistive systems for high-impact applications.
+            </p>
+            <dl class="metrics">
+              <div><dt>Focus</dt><dd>Wearable AI</dd></div>
+              <div><dt>Domains</dt><dd>Medical · Defense · Commercial</dd></div>
+              <div><dt>Model</dt><dd>IP · Grants · Consulting</dd></div>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
@@ -74,19 +81,28 @@
     <section class="section intro-band">
       <div class="container three-pillars">
         <article>
-          <span class="pillar-number">01</span>
-          <h3>Medicine</h3>
-          <p>Wearable systems for physiological insight, assistive function, safety monitoring, and adaptive intervention.</p>
+          <div class="pillar-visual pillar-visual--biosensing" role="img" aria-label="Wearable physiological sensing cuff concept"></div>
+          <div class="pillar-copy">
+            <span class="pillar-number">01</span>
+            <h3>Medicine</h3>
+            <p>Wearable systems for physiological insight, assistive function, safety monitoring, and adaptive intervention.</p>
+          </div>
         </article>
         <article>
-          <span class="pillar-number">02</span>
-          <h3>Defense & human performance</h3>
-          <p>Fieldable interfaces, operator-aware sensing, wearable support, and human-machine teaming for demanding environments.</p>
+          <div class="pillar-visual pillar-visual--orthosis" role="img" aria-label="Assistive robotic knee orthosis concept"></div>
+          <div class="pillar-copy">
+            <span class="pillar-number">02</span>
+            <h3>Defense & human performance</h3>
+            <p>Fieldable interfaces, operator-aware sensing, wearable support, and human-machine teaming for demanding environments.</p>
+          </div>
         </article>
         <article>
-          <span class="pillar-number">03</span>
-          <h3>Commercial systems</h3>
-          <p>Product concepts and prototype architectures for advanced wearables, robotics, sensing, and human augmentation.</p>
+          <div class="pillar-visual pillar-visual--perception" role="img" aria-label="Wearable perception headset and sensor vest concept"></div>
+          <div class="pillar-copy">
+            <span class="pillar-number">03</span>
+            <h3>Commercial systems</h3>
+            <p>Product concepts and prototype architectures for advanced wearables, robotics, sensing, and human augmentation.</p>
+          </div>
         </article>
       </div>
     </section>
@@ -197,7 +213,7 @@
           <p class="eyebrow">Selected project themes</p>
           <h2>High-level, non-confidential invention areas.</h2>
           <p>
-            Replace these summaries with public-facing descriptions as filings, prototypes, and collaborations mature.
+            Our research spans adaptive health intelligence, wearable perception, robotic interfaces, and haptic augmentation.
           </p>
         </div>
 
@@ -219,6 +235,22 @@
             <p>Wearable feedback architectures that support perception, guidance, safety, and task-relevant information delivery.</p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section section-muted ip-portfolio" id="ip-portfolio" aria-labelledby="ip-heading">
+      <div class="container ip-layout">
+        <div class="ip-intro">
+          <p class="eyebrow">Intellectual property</p>
+          <h2 id="ip-heading">U.S. provisional patent applications.</h2>
+          <p>HSL has filed provisional patent applications spanning wearable perception, adaptive disease intelligence, and robotic human-device interfaces.</p>
+          <p class="ip-note">The application titles are listed here for informational purposes. These are provisional applications, not issued patents.</p>
+        </div>
+        <ul class="ip-list" aria-label="Provisional patent application titles">
+          <li>Cooperative Wearable Perception System with Gaze-Guided Steerable Sensor Control, Cognitive-State-Adaptive Arbitration, and Hierarchical Hazard Escalation</li>
+          <li>Adaptive Disease Intelligence System with Patient-Directed Physiological Modeling, Predictive Instability Detection, and Federated Research Architecture</li>
+          <li>Self-Attaching and Self-Regulating Robotic Human-Device Attachment Interface with Adaptive Thermal Regulation, Sensor Coupling, Cognitive-State Estimation, and Variable Mechanical Impedance</li>
+        </ul>
       </div>
     </section>
 
@@ -244,7 +276,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <img src="assets/img/hsl-submark-blue-transparent.png" alt="" class="footer-mark">
+      <img src="assets/img/hsl-submark.svg" alt="" class="footer-mark">
       <p>© <span data-year></span> Hammond Systems Laboratory LLC. All rights reserved.</p>
       <p class="footer-note">AI-enabled wearable systems · Robotics · Human augmentation</p>
     </div>

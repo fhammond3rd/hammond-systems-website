@@ -7,7 +7,7 @@ This is a static, editable website package for Hammond Systems Laboratory LLC.
 - `index.html` — the main one-page website
 - `assets/css/styles.css` — site styling and brand colors
 - `assets/js/main.js` — mobile navigation and small enhancements
-- `assets/img/` — logo, submark, favicon, and source logo sheet
+- `assets/img/` — logo, submark, favicon, source logo sheet, and optimized WebP blueprint-style concept illustrations
 - `content/site-copy.md` — editable copy reference
 - `robots.txt` and `sitemap.xml` — starter search-engine files
 
@@ -26,6 +26,18 @@ Then open:
 ```text
 http://localhost:8000
 ```
+
+## Blueprint-style visual accents
+
+The hero features a full-body wearable robotics concept and exploded views. Three device-study crops illustrate the medicine, defense/human performance, and commercial pillars. Both assets are original AI-generated concept visuals inspired by the provided HSL blueprint wallpaper; they are illustrative, not photographs of HSL hardware or specifications of filed inventions.
+
+- `assets/img/hsl-wearable-augmentation-blueprint.webp` — hero concept rendering
+- `assets/img/hsl-device-blueprint-studies.webp` — biosensing cuff, assistive orthosis, and perception/haptic wearables
+- The final section of `assets/css/styles.css` contains the blueprint visual accents and responsive refinements.
+
+## Intellectual property portfolio
+
+The IP Portfolio navigation item opens a dedicated section following the selected project themes. It lists the three formal U.S. provisional patent application titles, with an explicit distinction between provisional applications and issued patents. Application numbers, filing PDFs, and additional technical details are deliberately not included. Keep the portfolio status accurate as the applications progress.
 
 ## How to change the brand color
 
