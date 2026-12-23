@@ -524,9 +524,13 @@ h3 {
 }
 
 .footer-mark {
-  width: 96px;
-  filter: brightness(0) invert(1);
-  opacity: 0.86;
+  /* Use the supplied official white mark without redrawing or stretching it.
+     Compensate for its built-in black margins to retain the original footprint. */
+  width: 120px;
+  height: auto;
+  flex: 0 0 auto;
+  margin: -11px -12px;
+  mix-blend-mode: screen;
 }
 
 .footer-inner p {
