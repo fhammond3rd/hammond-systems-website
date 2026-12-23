@@ -4,7 +4,15 @@ Use this file as the easiest place to revise the site's language.
 
 ## Core positioning
 
-AI-enabled wearable systems for medicine, defense, and human augmentation.
+Headline: Wearable systems that sense, adapt, and assist.
+
+Hammond Systems Laboratory develops wearable sensing, robotic assistance, and human-machine interfaces for medicine, defense, and human augmentation.
+
+## Founder credentials
+
+- 12+ patents held by founder Frank L. Hammond III, Ph.D.
+- NSF, NIH, NASA, and DoD have funded the founder's research
+- 3 provisional applications filed by HSL
 
 ## Founder
 
@@ -17,12 +25,12 @@ Hammond Systems Laboratory LLC
 frank@hammondsystems.io  
 Atlanta, Georgia
 
-## Suggested non-confidential project themes
+## What we're building
 
 - Adaptive disease intelligence and physiological monitoring
-- Wearable perception and attention-aware sensing
+- Wearable perception and human-machine teaming
 - Self-regulating wearable robotic interfaces
-- Haptically enabled human augmentation
+- Haptic and perceptual augmentation
 
 ## U.S. provisional patent applications
 

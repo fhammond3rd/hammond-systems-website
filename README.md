@@ -27,17 +27,26 @@ Then open:
 http://localhost:8000
 ```
 
-## Blueprint-style visual accents
+## Concept artwork
 
-The hero features a full-body wearable robotics concept and exploded views. Three device-study crops illustrate the medicine, defense/human performance, and commercial pillars. Both assets are original AI-generated concept visuals inspired by the provided HSL blueprint wallpaper; they are illustrative, not photographs of HSL hardware or specifications of filed inventions.
+All artwork is AI-generated concept imagery, not photographs of HSL hardware or specifications of filed inventions. The page images are crops of two original files, which are kept in `assets/img/`:
 
-- `assets/img/hsl-wearable-augmentation-blueprint.webp` — hero concept rendering
-- `assets/img/hsl-device-blueprint-studies.webp` — biosensing cuff, assistive orthosis, and perception/haptic wearables
-- The final section of `assets/css/styles.css` contains the blueprint visual accents and responsive refinements.
+- `hsl-wearable-augmentation-blueprint.webp`: source for `hero-figure.webp` and the four `project-*.webp` images
+- `hsl-device-blueprint-studies.webp`: source for the three `pillar-*.webp` images
+
+`share-card.jpg` is the 1200x630 picture shown when the site is linked on LinkedIn or in messages.
+
+## Adding the founder photo and profile links
+
+Open `index.html` and search for `FOUNDER PHOTO` and `PROFILE LINKS`. Each marks a ready-made block that is switched off. Add your photo file or addresses, then remove the comment marks as described there.
+
+## Font
+
+The site uses Inter, bundled in `assets/fonts/` with its open-source license, so it looks the same on every computer.
 
 ## Intellectual property portfolio
 
-The IP Portfolio navigation item opens a dedicated section following the selected project themes. It lists the three formal U.S. provisional patent application titles, with an explicit distinction between provisional applications and issued patents. Application numbers, filing PDFs, and additional technical details are deliberately not included. Keep the portfolio status accurate as the applications progress.
+The IP Portfolio navigation item opens a dedicated section near the end of the page. It lists the three formal U.S. provisional patent application titles, with an explicit distinction between provisional applications and issued patents. Application numbers, filing PDFs, and additional technical details are deliberately not included. Keep the portfolio status accurate as the applications progress.
 
 ## How to change the brand color
 
@@ -64,8 +73,7 @@ For a simple launch, upload the full contents of this folder so that `index.html
 
 ## Suggested next edits
 
-1. Replace placeholder project descriptions with final public-safe summaries.
-2. Add a downloadable PDF capability statement.
-3. Add a downloadable CV or industry resume.
-4. Add LinkedIn and/or Google Scholar links.
-5. Update `sitemap.xml` with the final live domain if different from `https://hammondsystems.io/`.
+1. Add the founder portrait and profile links (see above).
+2. Replace concept images with cleared photos of real prototypes where possible.
+3. Add a downloadable PDF capability statement.
+4. If the live domain is not `https://hammondsystems.io/`, update `sitemap.xml` and the link addresses at the top of `index.html`.
