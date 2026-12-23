@@ -10,7 +10,7 @@ Hammond Systems Laboratory develops wearable sensing, robotic assistance, and hu
 
 ## Founder credentials
 
-- 12+ patents held by founder Frank L. Hammond III, Ph.D.
+- 22 patents held by founder Frank L. Hammond III, Ph.D.
 - NSF, NIH, NASA, and DoD have funded the founder's research
 - 3 provisional applications filed by HSL
 
